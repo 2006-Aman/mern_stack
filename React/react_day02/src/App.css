@@ -1,0 +1,153 @@
+.app {
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+}
+
+.product-page {
+  flex: 1;
+  padding: 48px 20px;
+  background: #f5f7fb;
+}
+
+.product-section {
+  width: min(100%, 1200px);
+  margin: 0 auto;
+}
+
+.product-heading {
+  margin-bottom: 28px;
+  text-align: center;
+}
+
+.product-heading p {
+  margin: 0 0 8px;
+  color: #707887;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.product-heading h1 {
+  margin: 0;
+  color: #1c2430;
+  font-size: clamp(28px, 4vw, 38px);
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+  gap: 24px;
+}
+
+.product-card {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid #e6e9ef;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 16px 40px rgb(25 35 55 / 9%);
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 22px 48px rgb(25 35 55 / 14%);
+}
+
+.product-image-wrap {
+  position: relative;
+  padding: 14px;
+  background: #f0f2f5;
+}
+
+.product-image {
+  display: block;
+  width: 100%;
+  height: 240px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.product-badge {
+  position: absolute;
+  top: 26px;
+  left: 26px;
+  padding: 7px 11px;
+  border-radius: 999px;
+  background: #fff;
+  color: #242a36;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.product-details {
+  flex: 1;
+  padding: 20px 22px 22px;
+}
+
+.product-details h2 {
+  margin: 0;
+}
+
+.product-details .product-category {
+  margin: 0 0 7px;
+  color: #707887;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.product-details h2 {
+  color: #1c2430;
+  font-size: 24px;
+  line-height: 1.2;
+}
+
+.product-details .product-description {
+  margin: 9px 0 0;
+  color: #697386;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.product-price-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid #edf0f4;
+}
+
+.product-price-label {
+  color: #697386;
+  font-size: 14px;
+}
+
+.product-price {
+  color: #1c2430;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.footer {
+  padding: 16px;
+  text-align: center;
+}
+
+.footer p {
+  margin: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .product-card {
+    transition: none;
+  }
+}
